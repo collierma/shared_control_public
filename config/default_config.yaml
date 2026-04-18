@@ -1,0 +1,9 @@
+paradigm: adjustable_auton
+log_dir: default
+object_file: default
+alpha_max: 0.8
+alpha_min: 0.2
+conf_max: 0.7
+conf_min: 0.4
+input_interface: generic_joystick
+num_input_dofs: 3

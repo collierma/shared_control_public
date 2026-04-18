@@ -1,0 +1,21 @@
+objects:
+  table:
+    pose:
+      position: [0.385819,0.,-0.755],
+      orientation: [0.,0.,0.,1.]
+    is_goal: False
+    generic_name: 'table'
+  kinova_holder1:
+    pose:
+      position: [0.402936, 0.271632, 0.0414798],
+      orientation: [0.,0.,0.259,0.966]
+    is_goal: True
+    offset: [0.02,0.0,0.0]
+    generic_name: 'kinova_holder'
+  kinova_holder2:
+    pose:
+      position: [0.402936, 0.0, 0.0414798],
+      orientation: [0.,0.,0.383,0.924]
+    is_goal: True
+    offset: [0.02,0.,0.]
+    generic_name: 'kinova_holder'
